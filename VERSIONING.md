@@ -1,6 +1,6 @@
 # Versionado
 
-Una sola **versión de producto** para el ecosistema (hoy **0.4.0**). No hay versiones compuestas tipo `app_back` / `app_front`.
+Una sola **versión de producto** para el ecosistema (hoy **0.6.2** en la web; el backend va en 0.5.4 porque 0.5.5–0.6.2 no tocaron la API). No hay versiones compuestas tipo `app_back` / `app_front`.
 
 ## Fuente de verdad
 
