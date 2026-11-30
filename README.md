@@ -1,6 +1,6 @@
 # 🎵 Audio Streaming
 
-[![Version](https://img.shields.io/badge/version-v0.5.0-blue?style=flat-square)](./RELEASE.md)
+[![Version](https://img.shields.io/badge/version-v0.6.2-blue?style=flat-square)](./RELEASE.md)
 [![Backend](https://img.shields.io/badge/backend-Spring%20Boot%204%20%7C%20Java%2025-brightgreen?style=flat-square&logo=springboot&logoColor=white)](https://github.com/B3RT1C/audio-streaming-backend)
 [![Frontend](https://img.shields.io/badge/frontend-Angular%2021%20%7C%20TypeScript-red?style=flat-square&logo=angular&logoColor=white)](https://github.com/B3RT1C/audio-streaming-web)
 [![Database](https://img.shields.io/badge/database-PostgreSQL%20%7C%20Flyway-blue?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/B3RT1C/audio-streaming-backend)
@@ -66,7 +66,9 @@ graph TD
 | **v0.2.0** | Completado | Metadatos de biblioteca (artista, álbum), playlists y reproductor web. |
 | **v0.3.0** | Completado | Título secundario, artistas múltiples, etiquetas libres y autocompletado. |
 | **v0.4.0** | Completado | Etiquetas tipadas (`tag_types`), filtros combinados AND (`f`), orden aleatorio determinista (`seed`). |
-| **v0.5.0** *(Actual)* | **En producción** | Eventos de escucha (`play_events`), estadísticas históricas y timeline (`/stats/*`), stream HTTP con cabecera Range (códigos 206/416), integración bajo subpath `/musica/` con Caddy. |
+| **v0.5.0** | Completado | Eventos de escucha (`play_events`), estadísticas históricas y timeline (`/stats/*`), stream HTTP con cabecera Range (códigos 206/416), integración bajo subpath `/musica/` con Caddy. |
+| **v0.5.1–v0.5.7** | Completado | Carátulas reales, cola mejorada (a continuación, recordar al recargar, temporizador), «Me gusta», ordenar, sesiones DJ aparte. |
+| **v0.6.2** *(Actual)* | **En producción** | Interfaz reorganizada (escritorio y móvil), «Buscar» separado con recientes, «Inicio» y escucha sin conexión (con HTTPS). Notas: [releases/v0.6.2.md](./releases/v0.6.2.md). |
 | **v1.0.0** | En diseño | Cliente desktop con sincronización offline local. |
 
 ---
